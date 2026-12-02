@@ -1,0 +1,6002 @@
+[
+  {
+    "log_id": "L0512",
+    "target_patient": "MIMIC-291",
+    "hour_of_day": 8,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 23,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0374",
+    "target_patient": "MIMIC-819",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 14,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0500",
+    "target_patient": "MIMIC-297",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0556",
+    "target_patient": "MIMIC-844",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0262",
+    "target_patient": "MIMIC-690",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0559",
+    "target_patient": "MIMIC-51",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0291",
+    "target_patient": "MIMIC-174",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0593",
+    "target_patient": "MIMIC-243",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 30,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0446",
+    "target_patient": "MIMIC-669",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0106",
+    "target_patient": "MIMIC-61",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0346",
+    "target_patient": "MIMIC-226",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0594",
+    "target_patient": "MIMIC-69",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0442",
+    "target_patient": "MIMIC-774",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0389",
+    "target_patient": "MIMIC-27",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 36,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0338",
+    "target_patient": "MIMIC-710",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0574",
+    "target_patient": "MIMIC-257",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0361",
+    "target_patient": "MIMIC-179",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0185",
+    "target_patient": "MIMIC-108",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0027",
+    "target_patient": "MIMIC-727",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 179,
+    "session_duration": 431,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0007",
+    "target_patient": "MIMIC-60",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 61,
+    "session_duration": 493,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0337",
+    "target_patient": "MIMIC-274",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0372",
+    "target_patient": "MIMIC-39",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0229",
+    "target_patient": "MIMIC-117",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 24,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0209",
+    "target_patient": "MIMIC-702",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0316",
+    "target_patient": "MIMIC-269",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0575",
+    "target_patient": "MIMIC-43",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 8,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0450",
+    "target_patient": "MIMIC-859",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0312",
+    "target_patient": "MIMIC-171",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 28,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0376",
+    "target_patient": "MIMIC-151",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0297",
+    "target_patient": "MIMIC-791",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0466",
+    "target_patient": "MIMIC-209",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 44,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0059",
+    "target_patient": "MIMIC-244",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 139,
+    "session_duration": 571,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0412",
+    "target_patient": "MIMIC-20",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0129",
+    "target_patient": "MIMIC-834",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0259",
+    "target_patient": "MIMIC-291",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0167",
+    "target_patient": "MIMIC-108",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 28,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0491",
+    "target_patient": "MIMIC-789",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 22,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0401",
+    "target_patient": "MIMIC-192",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 7,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0222",
+    "target_patient": "MIMIC-820",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0519",
+    "target_patient": "MIMIC-166",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 30,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0001",
+    "target_patient": "MIMIC-89",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 76,
+    "session_duration": 466,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0359",
+    "target_patient": "MIMIC-668",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 4,
+    "session_duration": 14,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0064",
+    "target_patient": "MIMIC-780",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 117,
+    "session_duration": 378,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0309",
+    "target_patient": "MIMIC-774",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 5,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0540",
+    "target_patient": "MIMIC-757",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0434",
+    "target_patient": "MIMIC-168",
+    "hour_of_day": 8,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0407",
+    "target_patient": "MIMIC-100",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 17,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0341",
+    "target_patient": "MIMIC-55",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0285",
+    "target_patient": "MIMIC-839",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0142",
+    "target_patient": "MIMIC-5",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0419",
+    "target_patient": "MIMIC-707",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0295",
+    "target_patient": "MIMIC-669",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0380",
+    "target_patient": "MIMIC-85",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 19,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0292",
+    "target_patient": "MIMIC-315",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0246",
+    "target_patient": "MIMIC-239",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 5,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0457",
+    "target_patient": "MIMIC-179",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0204",
+    "target_patient": "MIMIC-218",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0026",
+    "target_patient": "MIMIC-43",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 117,
+    "session_duration": 376,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0558",
+    "target_patient": "MIMIC-759",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 11,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0199",
+    "target_patient": "MIMIC-186",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 10,
+    "session_duration": 36,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0110",
+    "target_patient": "MIMIC-687",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0371",
+    "target_patient": "MIMIC-175",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0071",
+    "target_patient": "MIMIC-834",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 113,
+    "session_duration": 461,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0187",
+    "target_patient": "MIMIC-696",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0118",
+    "target_patient": "MIMIC-187",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0203",
+    "target_patient": "MIMIC-716",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 16,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0598",
+    "target_patient": "MIMIC-113",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0351",
+    "target_patient": "MIMIC-122",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 41,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0148",
+    "target_patient": "MIMIC-100",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0134",
+    "target_patient": "MIMIC-24",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0205",
+    "target_patient": "MIMIC-201",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 23,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0454",
+    "target_patient": "MIMIC-74",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0098",
+    "target_patient": "MIMIC-277",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0464",
+    "target_patient": "MIMIC-258",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0226",
+    "target_patient": "MIMIC-55",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0439",
+    "target_patient": "MIMIC-108",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0219",
+    "target_patient": "MIMIC-692",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0002",
+    "target_patient": "MIMIC-770",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 57,
+    "session_duration": 167,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0189",
+    "target_patient": "MIMIC-836",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 8,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0399",
+    "target_patient": "MIMIC-283",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 23,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0475",
+    "target_patient": "MIMIC-174",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0551",
+    "target_patient": "MIMIC-217",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 22,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0149",
+    "target_patient": "MIMIC-729",
+    "hour_of_day": 9,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0501",
+    "target_patient": "MIMIC-138",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0533",
+    "target_patient": "MIMIC-734",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 7,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0190",
+    "target_patient": "MIMIC-75",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0091",
+    "target_patient": "MIMIC-133",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0264",
+    "target_patient": "MIMIC-822",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0379",
+    "target_patient": "MIMIC-316",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 10,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0521",
+    "target_patient": "MIMIC-82",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0116",
+    "target_patient": "MIMIC-773",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0342",
+    "target_patient": "MIMIC-318",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0035",
+    "target_patient": "MIMIC-88",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 66,
+    "session_duration": 293,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0340",
+    "target_patient": "MIMIC-101",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0004",
+    "target_patient": "MIMIC-146",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 51,
+    "session_duration": 508,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0217",
+    "target_patient": "MIMIC-230",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0077",
+    "target_patient": "MIMIC-860",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 107,
+    "session_duration": 132,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0073",
+    "target_patient": "MIMIC-166",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 155,
+    "session_duration": 132,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0496",
+    "target_patient": "MIMIC-659",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0130",
+    "target_patient": "MIMIC-70",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0384",
+    "target_patient": "MIMIC-240",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 44,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0509",
+    "target_patient": "MIMIC-255",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0284",
+    "target_patient": "MIMIC-118",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0147",
+    "target_patient": "MIMIC-233",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0397",
+    "target_patient": "MIMIC-314",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0036",
+    "target_patient": "MIMIC-679",
+    "hour_of_day": 22,
+    "day_of_week": 5,
+    "access_count": 200,
+    "session_duration": 232,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0561",
+    "target_patient": "MIMIC-767",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 35,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0441",
+    "target_patient": "MIMIC-647",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0152",
+    "target_patient": "MIMIC-140",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0276",
+    "target_patient": "MIMIC-154",
+    "hour_of_day": 10,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 11,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0225",
+    "target_patient": "MIMIC-258",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0232",
+    "target_patient": "MIMIC-107",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0347",
+    "target_patient": "MIMIC-712",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0208",
+    "target_patient": "MIMIC-12",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0443",
+    "target_patient": "MIMIC-73",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0555",
+    "target_patient": "MIMIC-730",
+    "hour_of_day": 8,
+    "day_of_week": 3,
+    "access_count": 4,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0018",
+    "target_patient": "MIMIC-778",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 86,
+    "session_duration": 255,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0373",
+    "target_patient": "MIMIC-201",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0201",
+    "target_patient": "MIMIC-810",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 45,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0387",
+    "target_patient": "MIMIC-100",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0573",
+    "target_patient": "MIMIC-179",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0449",
+    "target_patient": "MIMIC-299",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 5,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0535",
+    "target_patient": "MIMIC-188",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 23,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0256",
+    "target_patient": "MIMIC-819",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 21,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0079",
+    "target_patient": "MIMIC-707",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 187,
+    "session_duration": 289,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0326",
+    "target_patient": "MIMIC-102",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 7,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0274",
+    "target_patient": "MIMIC-10",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0003",
+    "target_patient": "MIMIC-762",
+    "hour_of_day": 22,
+    "day_of_week": 5,
+    "access_count": 193,
+    "session_duration": 221,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0117",
+    "target_patient": "MIMIC-20",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0453",
+    "target_patient": "MIMIC-287",
+    "hour_of_day": 15,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0275",
+    "target_patient": "MIMIC-39",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 6,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0156",
+    "target_patient": "MIMIC-39",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0166",
+    "target_patient": "MIMIC-649",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0488",
+    "target_patient": "MIMIC-93",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0272",
+    "target_patient": "MIMIC-270",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0577",
+    "target_patient": "MIMIC-794",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0386",
+    "target_patient": "MIMIC-17",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0304",
+    "target_patient": "MIMIC-66",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0592",
+    "target_patient": "MIMIC-740",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0283",
+    "target_patient": "MIMIC-810",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0324",
+    "target_patient": "MIMIC-127",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0560",
+    "target_patient": "MIMIC-210",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 5,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0270",
+    "target_patient": "MIMIC-22",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0032",
+    "target_patient": "MIMIC-56",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 190,
+    "session_duration": 204,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0049",
+    "target_patient": "MIMIC-728",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 158,
+    "session_duration": 476,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0054",
+    "target_patient": "MIMIC-105",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 198,
+    "session_duration": 424,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0042",
+    "target_patient": "MIMIC-161",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 75,
+    "session_duration": 151,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0456",
+    "target_patient": "MIMIC-78",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 6,
+    "session_duration": 19,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0188",
+    "target_patient": "MIMIC-281",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0356",
+    "target_patient": "MIMIC-234",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0531",
+    "target_patient": "MIMIC-31",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 27,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0216",
+    "target_patient": "MIMIC-267",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0132",
+    "target_patient": "MIMIC-118",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0544",
+    "target_patient": "MIMIC-718",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0128",
+    "target_patient": "MIMIC-265",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0008",
+    "target_patient": "MIMIC-217",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 70,
+    "session_duration": 402,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0345",
+    "target_patient": "MIMIC-733",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0564",
+    "target_patient": "MIMIC-5",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0235",
+    "target_patient": "MIMIC-272",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0313",
+    "target_patient": "MIMIC-164",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 27,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0234",
+    "target_patient": "MIMIC-696",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0230",
+    "target_patient": "MIMIC-140",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0206",
+    "target_patient": "MIMIC-233",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 14,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0137",
+    "target_patient": "MIMIC-747",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0296",
+    "target_patient": "MIMIC-153",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0268",
+    "target_patient": "MIMIC-19",
+    "hour_of_day": 10,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0194",
+    "target_patient": "MIMIC-6",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 15,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0459",
+    "target_patient": "MIMIC-54",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 16,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0597",
+    "target_patient": "MIMIC-252",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0058",
+    "target_patient": "MIMIC-43",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 68,
+    "session_duration": 395,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0421",
+    "target_patient": "MIMIC-46",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0105",
+    "target_patient": "MIMIC-26",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0566",
+    "target_patient": "MIMIC-88",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0396",
+    "target_patient": "MIMIC-649",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0344",
+    "target_patient": "MIMIC-41",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0495",
+    "target_patient": "MIMIC-822",
+    "hour_of_day": 9,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 5,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0213",
+    "target_patient": "MIMIC-771",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0170",
+    "target_patient": "MIMIC-68",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0261",
+    "target_patient": "MIMIC-261",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0431",
+    "target_patient": "MIMIC-728",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0144",
+    "target_patient": "MIMIC-726",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0068",
+    "target_patient": "MIMIC-65",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 69,
+    "session_duration": 572,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0057",
+    "target_patient": "MIMIC-253",
+    "hour_of_day": 1,
+    "day_of_week": 6,
+    "access_count": 167,
+    "session_duration": 281,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0240",
+    "target_patient": "MIMIC-834",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0486",
+    "target_patient": "MIMIC-659",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0368",
+    "target_patient": "MIMIC-69",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 17,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0487",
+    "target_patient": "MIMIC-698",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0355",
+    "target_patient": "MIMIC-19",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0328",
+    "target_patient": "MIMIC-268",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0282",
+    "target_patient": "MIMIC-316",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0263",
+    "target_patient": "MIMIC-54",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0583",
+    "target_patient": "MIMIC-734",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0094",
+    "target_patient": "MIMIC-860",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0260",
+    "target_patient": "MIMIC-152",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0099",
+    "target_patient": "MIMIC-223",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0563",
+    "target_patient": "MIMIC-678",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0430",
+    "target_patient": "MIMIC-58",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0023",
+    "target_patient": "MIMIC-137",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 191,
+    "session_duration": 560,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0238",
+    "target_patient": "MIMIC-693",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0480",
+    "target_patient": "MIMIC-766",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0253",
+    "target_patient": "MIMIC-659",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0120",
+    "target_patient": "MIMIC-681",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 30,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0508",
+    "target_patient": "MIMIC-74",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0318",
+    "target_patient": "MIMIC-781",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0078",
+    "target_patient": "MIMIC-832",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 67,
+    "session_duration": 515,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0418",
+    "target_patient": "MIMIC-80",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0499",
+    "target_patient": "MIMIC-818",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0020",
+    "target_patient": "MIMIC-175",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 180,
+    "session_duration": 372,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0074",
+    "target_patient": "MIMIC-192",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 113,
+    "session_duration": 256,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0350",
+    "target_patient": "MIMIC-214",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0043",
+    "target_patient": "MIMIC-60",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 113,
+    "session_duration": 218,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0258",
+    "target_patient": "MIMIC-679",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0006",
+    "target_patient": "MIMIC-836",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 73,
+    "session_duration": 314,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0233",
+    "target_patient": "MIMIC-93",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0436",
+    "target_patient": "MIMIC-209",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 23,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0546",
+    "target_patient": "MIMIC-721",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0153",
+    "target_patient": "MIMIC-705",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 17,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0160",
+    "target_patient": "MIMIC-288",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 38,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0589",
+    "target_patient": "MIMIC-852",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0461",
+    "target_patient": "MIMIC-761",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 14,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0354",
+    "target_patient": "MIMIC-141",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0022",
+    "target_patient": "MIMIC-93",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 66,
+    "session_duration": 317,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0557",
+    "target_patient": "MIMIC-160",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0467",
+    "target_patient": "MIMIC-312",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0427",
+    "target_patient": "MIMIC-138",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 7,
+    "session_duration": 29,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0250",
+    "target_patient": "MIMIC-728",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0588",
+    "target_patient": "MIMIC-665",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 2,
+    "session_duration": 19,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0476",
+    "target_patient": "MIMIC-77",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 15,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0215",
+    "target_patient": "MIMIC-124",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0553",
+    "target_patient": "MIMIC-108",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0146",
+    "target_patient": "MIMIC-186",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0100",
+    "target_patient": "MIMIC-792",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0520",
+    "target_patient": "MIMIC-855",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0543",
+    "target_patient": "MIMIC-817",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0060",
+    "target_patient": "MIMIC-219",
+    "hour_of_day": 1,
+    "day_of_week": 6,
+    "access_count": 122,
+    "session_duration": 200,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0470",
+    "target_patient": "MIMIC-148",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0506",
+    "target_patient": "MIMIC-193",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0307",
+    "target_patient": "MIMIC-93",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0067",
+    "target_patient": "MIMIC-73",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 191,
+    "session_duration": 481,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0428",
+    "target_patient": "MIMIC-740",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 27,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0481",
+    "target_patient": "MIMIC-137",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0493",
+    "target_patient": "MIMIC-780",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0184",
+    "target_patient": "MIMIC-120",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 44,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0141",
+    "target_patient": "MIMIC-698",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0530",
+    "target_patient": "MIMIC-813",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0523",
+    "target_patient": "MIMIC-93",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 36,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0048",
+    "target_patient": "MIMIC-787",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 147,
+    "session_duration": 121,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0052",
+    "target_patient": "MIMIC-228",
+    "hour_of_day": 22,
+    "day_of_week": 5,
+    "access_count": 64,
+    "session_duration": 380,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0507",
+    "target_patient": "MIMIC-702",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 45,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0492",
+    "target_patient": "MIMIC-793",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0426",
+    "target_patient": "MIMIC-845",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0040",
+    "target_patient": "MIMIC-126",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 98,
+    "session_duration": 168,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0562",
+    "target_patient": "MIMIC-842",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 11,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0505",
+    "target_patient": "MIMIC-85",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0155",
+    "target_patient": "MIMIC-4",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0084",
+    "target_patient": "MIMIC-128",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 134,
+    "session_duration": 439,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0541",
+    "target_patient": "MIMIC-733",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0587",
+    "target_patient": "MIMIC-782",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0247",
+    "target_patient": "MIMIC-168",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0173",
+    "target_patient": "MIMIC-23",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0502",
+    "target_patient": "MIMIC-198",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 18,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0038",
+    "target_patient": "MIMIC-131",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 181,
+    "session_duration": 241,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0082",
+    "target_patient": "MIMIC-782",
+    "hour_of_day": 22,
+    "day_of_week": 5,
+    "access_count": 148,
+    "session_duration": 580,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0280",
+    "target_patient": "MIMIC-694",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0087",
+    "target_patient": "MIMIC-864",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 94,
+    "session_duration": 435,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0175",
+    "target_patient": "MIMIC-184",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0404",
+    "target_patient": "MIMIC-228",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0310",
+    "target_patient": "MIMIC-677",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0582",
+    "target_patient": "MIMIC-148",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 5,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0393",
+    "target_patient": "MIMIC-215",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0367",
+    "target_patient": "MIMIC-862",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0323",
+    "target_patient": "MIMIC-65",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0585",
+    "target_patient": "MIMIC-153",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0348",
+    "target_patient": "MIMIC-41",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0231",
+    "target_patient": "MIMIC-816",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0083",
+    "target_patient": "MIMIC-840",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 50,
+    "session_duration": 386,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0115",
+    "target_patient": "MIMIC-306",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0437",
+    "target_patient": "MIMIC-772",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0343",
+    "target_patient": "MIMIC-713",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0192",
+    "target_patient": "MIMIC-768",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0279",
+    "target_patient": "MIMIC-136",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0319",
+    "target_patient": "MIMIC-236",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 27,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0569",
+    "target_patient": "MIMIC-171",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 38,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0378",
+    "target_patient": "MIMIC-197",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0211",
+    "target_patient": "MIMIC-284",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0388",
+    "target_patient": "MIMIC-765",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 22,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0471",
+    "target_patient": "MIMIC-75",
+    "hour_of_day": 10,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0224",
+    "target_patient": "MIMIC-716",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0197",
+    "target_patient": "MIMIC-81",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0024",
+    "target_patient": "MIMIC-182",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 187,
+    "session_duration": 504,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0320",
+    "target_patient": "MIMIC-3",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0055",
+    "target_patient": "MIMIC-298",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 199,
+    "session_duration": 409,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0131",
+    "target_patient": "MIMIC-157",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0179",
+    "target_patient": "MIMIC-770",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 41,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0034",
+    "target_patient": "MIMIC-709",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 145,
+    "session_duration": 344,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0447",
+    "target_patient": "MIMIC-241",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 43,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0107",
+    "target_patient": "MIMIC-791",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0135",
+    "target_patient": "MIMIC-833",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0005",
+    "target_patient": "MIMIC-310",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 121,
+    "session_duration": 199,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0472",
+    "target_patient": "MIMIC-280",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 19,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0171",
+    "target_patient": "MIMIC-223",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0045",
+    "target_patient": "MIMIC-668",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 163,
+    "session_duration": 533,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0085",
+    "target_patient": "MIMIC-819",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 179,
+    "session_duration": 278,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0425",
+    "target_patient": "MIMIC-267",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0177",
+    "target_patient": "MIMIC-8",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0394",
+    "target_patient": "MIMIC-702",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0039",
+    "target_patient": "MIMIC-775",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 188,
+    "session_duration": 187,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0363",
+    "target_patient": "MIMIC-42",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0352",
+    "target_patient": "MIMIC-37",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0484",
+    "target_patient": "MIMIC-700",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0053",
+    "target_patient": "MIMIC-863",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 67,
+    "session_duration": 465,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0432",
+    "target_patient": "MIMIC-102",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 7,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0113",
+    "target_patient": "MIMIC-220",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0333",
+    "target_patient": "MIMIC-286",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 36,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0369",
+    "target_patient": "MIMIC-180",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0538",
+    "target_patient": "MIMIC-165",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0016",
+    "target_patient": "MIMIC-286",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 118,
+    "session_duration": 153,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0383",
+    "target_patient": "MIMIC-649",
+    "hour_of_day": 8,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0200",
+    "target_patient": "MIMIC-105",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 19,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0489",
+    "target_patient": "MIMIC-649",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 5,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0536",
+    "target_patient": "MIMIC-80",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0385",
+    "target_patient": "MIMIC-128",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 18,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0595",
+    "target_patient": "MIMIC-74",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 17,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0150",
+    "target_patient": "MIMIC-250",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0157",
+    "target_patient": "MIMIC-273",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0193",
+    "target_patient": "MIMIC-279",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0570",
+    "target_patient": "MIMIC-853",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0301",
+    "target_patient": "MIMIC-222",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0114",
+    "target_patient": "MIMIC-307",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0182",
+    "target_patient": "MIMIC-55",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0362",
+    "target_patient": "MIMIC-244",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0287",
+    "target_patient": "MIMIC-225",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0375",
+    "target_patient": "MIMIC-91",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0413",
+    "target_patient": "MIMIC-142",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0332",
+    "target_patient": "MIMIC-312",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0249",
+    "target_patient": "MIMIC-811",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0327",
+    "target_patient": "MIMIC-840",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0223",
+    "target_patient": "MIMIC-715",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0080",
+    "target_patient": "MIMIC-702",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 198,
+    "session_duration": 255,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0069",
+    "target_patient": "MIMIC-659",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 199,
+    "session_duration": 402,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0390",
+    "target_patient": "MIMIC-80",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 23,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0154",
+    "target_patient": "MIMIC-679",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0172",
+    "target_patient": "MIMIC-297",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0409",
+    "target_patient": "MIMIC-817",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0353",
+    "target_patient": "MIMIC-776",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 24,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0485",
+    "target_patient": "MIMIC-178",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0339",
+    "target_patient": "MIMIC-837",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0191",
+    "target_patient": "MIMIC-100",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 16,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0037",
+    "target_patient": "MIMIC-233",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 108,
+    "session_duration": 154,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0186",
+    "target_patient": "MIMIC-771",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0552",
+    "target_patient": "MIMIC-75",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0056",
+    "target_patient": "MIMIC-858",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 130,
+    "session_duration": 242,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0514",
+    "target_patient": "MIMIC-25",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0300",
+    "target_patient": "MIMIC-686",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0075",
+    "target_patient": "MIMIC-232",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 147,
+    "session_duration": 566,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0510",
+    "target_patient": "MIMIC-8",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 37,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0030",
+    "target_patient": "MIMIC-688",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 64,
+    "session_duration": 243,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0165",
+    "target_patient": "MIMIC-317",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0395",
+    "target_patient": "MIMIC-131",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0174",
+    "target_patient": "MIMIC-746",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0066",
+    "target_patient": "MIMIC-731",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 83,
+    "session_duration": 446,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0103",
+    "target_patient": "MIMIC-646",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0468",
+    "target_patient": "MIMIC-805",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0497",
+    "target_patient": "MIMIC-96",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 24,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0000",
+    "target_patient": "MIMIC-776",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 56,
+    "session_duration": 499,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0244",
+    "target_patient": "MIMIC-99",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0448",
+    "target_patient": "MIMIC-27",
+    "hour_of_day": 9,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0010",
+    "target_patient": "MIMIC-236",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 124,
+    "session_duration": 160,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0435",
+    "target_patient": "MIMIC-175",
+    "hour_of_day": 8,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 19,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0308",
+    "target_patient": "MIMIC-156",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0411",
+    "target_patient": "MIMIC-785",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0571",
+    "target_patient": "MIMIC-56",
+    "hour_of_day": 9,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 45,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0046",
+    "target_patient": "MIMIC-734",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 73,
+    "session_duration": 594,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0019",
+    "target_patient": "MIMIC-839",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 199,
+    "session_duration": 339,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0251",
+    "target_patient": "MIMIC-6",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0089",
+    "target_patient": "MIMIC-134",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 169,
+    "session_duration": 346,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0158",
+    "target_patient": "MIMIC-692",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0277",
+    "target_patient": "MIMIC-151",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0252",
+    "target_patient": "MIMIC-650",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0534",
+    "target_patient": "MIMIC-267",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 1,
+    "session_duration": 19,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0382",
+    "target_patient": "MIMIC-746",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0072",
+    "target_patient": "MIMIC-235",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 89,
+    "session_duration": 593,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0288",
+    "target_patient": "MIMIC-127",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 38,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0290",
+    "target_patient": "MIMIC-665",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0180",
+    "target_patient": "MIMIC-853",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0358",
+    "target_patient": "MIMIC-710",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0360",
+    "target_patient": "MIMIC-313",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0014",
+    "target_patient": "MIMIC-139",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 119,
+    "session_duration": 593,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0302",
+    "target_patient": "MIMIC-798",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 3,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0417",
+    "target_patient": "MIMIC-682",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0357",
+    "target_patient": "MIMIC-49",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0580",
+    "target_patient": "MIMIC-293",
+    "hour_of_day": 14,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0162",
+    "target_patient": "MIMIC-816",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0303",
+    "target_patient": "MIMIC-282",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0121",
+    "target_patient": "MIMIC-197",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 24,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0090",
+    "target_patient": "MIMIC-797",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 15,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0479",
+    "target_patient": "MIMIC-317",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0478",
+    "target_patient": "MIMIC-3",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0596",
+    "target_patient": "MIMIC-89",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0294",
+    "target_patient": "MIMIC-315",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 38,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0423",
+    "target_patient": "MIMIC-170",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0391",
+    "target_patient": "MIMIC-308",
+    "hour_of_day": 18,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0028",
+    "target_patient": "MIMIC-94",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 188,
+    "session_duration": 518,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0377",
+    "target_patient": "MIMIC-821",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0273",
+    "target_patient": "MIMIC-102",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0581",
+    "target_patient": "MIMIC-810",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0554",
+    "target_patient": "MIMIC-13",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0336",
+    "target_patient": "MIMIC-204",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0126",
+    "target_patient": "MIMIC-817",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0051",
+    "target_patient": "MIMIC-41",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 62,
+    "session_duration": 419,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0081",
+    "target_patient": "MIMIC-3",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 138,
+    "session_duration": 493,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0119",
+    "target_patient": "MIMIC-295",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0299",
+    "target_patient": "MIMIC-670",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0392",
+    "target_patient": "MIMIC-830",
+    "hour_of_day": 10,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 23,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0438",
+    "target_patient": "MIMIC-805",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 19,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0547",
+    "target_patient": "MIMIC-681",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0241",
+    "target_patient": "MIMIC-833",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 23,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0498",
+    "target_patient": "MIMIC-316",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0029",
+    "target_patient": "MIMIC-243",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 54,
+    "session_duration": 177,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0455",
+    "target_patient": "MIMIC-803",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 21,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0398",
+    "target_patient": "MIMIC-122",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0415",
+    "target_patient": "MIMIC-650",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0483",
+    "target_patient": "MIMIC-849",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0112",
+    "target_patient": "MIMIC-819",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 18,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0305",
+    "target_patient": "MIMIC-772",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 12,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0163",
+    "target_patient": "MIMIC-144",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0013",
+    "target_patient": "MIMIC-732",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 93,
+    "session_duration": 393,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0545",
+    "target_patient": "MIMIC-779",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0138",
+    "target_patient": "MIMIC-697",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0198",
+    "target_patient": "MIMIC-253",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 30,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0164",
+    "target_patient": "MIMIC-12",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 40,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0257",
+    "target_patient": "MIMIC-715",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0289",
+    "target_patient": "MIMIC-727",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0176",
+    "target_patient": "MIMIC-796",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0248",
+    "target_patient": "MIMIC-846",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 38,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0440",
+    "target_patient": "MIMIC-318",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0444",
+    "target_patient": "MIMIC-854",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 38,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0458",
+    "target_patient": "MIMIC-735",
+    "hour_of_day": 15,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 15,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0183",
+    "target_patient": "MIMIC-681",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0365",
+    "target_patient": "MIMIC-798",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0400",
+    "target_patient": "MIMIC-286",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 4,
+    "session_duration": 39,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0494",
+    "target_patient": "MIMIC-16",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0009",
+    "target_patient": "MIMIC-666",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 197,
+    "session_duration": 218,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0406",
+    "target_patient": "MIMIC-166",
+    "hour_of_day": 10,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 16,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0567",
+    "target_patient": "MIMIC-778",
+    "hour_of_day": 14,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0515",
+    "target_patient": "MIMIC-805",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0572",
+    "target_patient": "MIMIC-233",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0127",
+    "target_patient": "MIMIC-173",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 33,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0269",
+    "target_patient": "MIMIC-235",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 41,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0408",
+    "target_patient": "MIMIC-689",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 7,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0329",
+    "target_patient": "MIMIC-852",
+    "hour_of_day": 10,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 28,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0102",
+    "target_patient": "MIMIC-768",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0214",
+    "target_patient": "MIMIC-132",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0070",
+    "target_patient": "MIMIC-279",
+    "hour_of_day": 1,
+    "day_of_week": 5,
+    "access_count": 128,
+    "session_duration": 306,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0196",
+    "target_patient": "MIMIC-229",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 17,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0490",
+    "target_patient": "MIMIC-139",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 20,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0590",
+    "target_patient": "MIMIC-764",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 40,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0529",
+    "target_patient": "MIMIC-70",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0245",
+    "target_patient": "MIMIC-148",
+    "hour_of_day": 18,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0281",
+    "target_patient": "MIMIC-822",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0451",
+    "target_patient": "MIMIC-20",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 23,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0599",
+    "target_patient": "MIMIC-699",
+    "hour_of_day": 8,
+    "day_of_week": 2,
+    "access_count": 1,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0526",
+    "target_patient": "MIMIC-708",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0539",
+    "target_patient": "MIMIC-786",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 7,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0331",
+    "target_patient": "MIMIC-57",
+    "hour_of_day": 13,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0125",
+    "target_patient": "MIMIC-103",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0549",
+    "target_patient": "MIMIC-238",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 25,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0317",
+    "target_patient": "MIMIC-813",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 17,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0314",
+    "target_patient": "MIMIC-665",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 10,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0017",
+    "target_patient": "MIMIC-858",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 104,
+    "session_duration": 455,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0511",
+    "target_patient": "MIMIC-829",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0452",
+    "target_patient": "MIMIC-46",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 21,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0228",
+    "target_patient": "MIMIC-304",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 37,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0522",
+    "target_patient": "MIMIC-749",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 28,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0140",
+    "target_patient": "MIMIC-319",
+    "hour_of_day": 8,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0591",
+    "target_patient": "MIMIC-214",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0465",
+    "target_patient": "MIMIC-54",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 11,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0109",
+    "target_patient": "MIMIC-106",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0181",
+    "target_patient": "MIMIC-41",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0088",
+    "target_patient": "MIMIC-659",
+    "hour_of_day": 22,
+    "day_of_week": 5,
+    "access_count": 127,
+    "session_duration": 266,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0218",
+    "target_patient": "MIMIC-674",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0349",
+    "target_patient": "MIMIC-736",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0195",
+    "target_patient": "MIMIC-142",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0015",
+    "target_patient": "MIMIC-202",
+    "hour_of_day": 2,
+    "day_of_week": 5,
+    "access_count": 108,
+    "session_duration": 540,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0537",
+    "target_patient": "MIMIC-178",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0516",
+    "target_patient": "MIMIC-135",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0370",
+    "target_patient": "MIMIC-713",
+    "hour_of_day": 16,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0420",
+    "target_patient": "MIMIC-279",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0221",
+    "target_patient": "MIMIC-678",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 41,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0293",
+    "target_patient": "MIMIC-18",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 6,
+    "session_duration": 41,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0524",
+    "target_patient": "MIMIC-831",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0513",
+    "target_patient": "MIMIC-828",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 3,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0025",
+    "target_patient": "MIMIC-729",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 78,
+    "session_duration": 270,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0236",
+    "target_patient": "MIMIC-650",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0482",
+    "target_patient": "MIMIC-198",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 44,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0021",
+    "target_patient": "MIMIC-194",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 89,
+    "session_duration": 441,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0062",
+    "target_patient": "MIMIC-273",
+    "hour_of_day": 23,
+    "day_of_week": 5,
+    "access_count": 84,
+    "session_duration": 255,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0169",
+    "target_patient": "MIMIC-319",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0504",
+    "target_patient": "MIMIC-193",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0424",
+    "target_patient": "MIMIC-829",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 2,
+    "session_duration": 7,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0433",
+    "target_patient": "MIMIC-92",
+    "hour_of_day": 8,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 9,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0527",
+    "target_patient": "MIMIC-144",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0047",
+    "target_patient": "MIMIC-281",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 173,
+    "session_duration": 229,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0065",
+    "target_patient": "MIMIC-665",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 158,
+    "session_duration": 544,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0528",
+    "target_patient": "MIMIC-81",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0518",
+    "target_patient": "MIMIC-110",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 8,
+    "session_duration": 19,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0330",
+    "target_patient": "MIMIC-305",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 10,
+    "session_duration": 14,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0550",
+    "target_patient": "MIMIC-761",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0101",
+    "target_patient": "MIMIC-823",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0033",
+    "target_patient": "MIMIC-154",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 104,
+    "session_duration": 595,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0011",
+    "target_patient": "MIMIC-732",
+    "hour_of_day": 0,
+    "day_of_week": 6,
+    "access_count": 121,
+    "session_duration": 352,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0565",
+    "target_patient": "MIMIC-233",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 3,
+    "session_duration": 31,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0265",
+    "target_patient": "MIMIC-57",
+    "hour_of_day": 10,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 45,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0584",
+    "target_patient": "MIMIC-823",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 12,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0586",
+    "target_patient": "MIMIC-671",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0410",
+    "target_patient": "MIMIC-8",
+    "hour_of_day": 11,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 29,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0202",
+    "target_patient": "MIMIC-692",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 10,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0576",
+    "target_patient": "MIMIC-687",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 7,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0227",
+    "target_patient": "MIMIC-46",
+    "hour_of_day": 9,
+    "day_of_week": 0,
+    "access_count": 8,
+    "session_duration": 33,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0578",
+    "target_patient": "MIMIC-319",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 2,
+    "session_duration": 37,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0012",
+    "target_patient": "MIMIC-148",
+    "hour_of_day": 2,
+    "day_of_week": 6,
+    "access_count": 103,
+    "session_duration": 463,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0124",
+    "target_patient": "MIMIC-113",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0143",
+    "target_patient": "MIMIC-705",
+    "hour_of_day": 13,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 21,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0104",
+    "target_patient": "MIMIC-755",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 31,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0473",
+    "target_patient": "MIMIC-139",
+    "hour_of_day": 17,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0096",
+    "target_patient": "MIMIC-288",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 8,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0255",
+    "target_patient": "MIMIC-754",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 8,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0568",
+    "target_patient": "MIMIC-187",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 40,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0414",
+    "target_patient": "MIMIC-762",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 6,
+    "session_duration": 44,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0031",
+    "target_patient": "MIMIC-713",
+    "hour_of_day": 23,
+    "day_of_week": 6,
+    "access_count": 67,
+    "session_duration": 509,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0178",
+    "target_patient": "MIMIC-13",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0266",
+    "target_patient": "MIMIC-771",
+    "hour_of_day": 16,
+    "day_of_week": 1,
+    "access_count": 6,
+    "session_duration": 27,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0306",
+    "target_patient": "MIMIC-115",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 20,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0050",
+    "target_patient": "MIMIC-171",
+    "hour_of_day": 1,
+    "day_of_week": 6,
+    "access_count": 105,
+    "session_duration": 149,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0525",
+    "target_patient": "MIMIC-290",
+    "hour_of_day": 13,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0405",
+    "target_patient": "MIMIC-821",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 5,
+    "session_duration": 17,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0364",
+    "target_patient": "MIMIC-667",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 42,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0254",
+    "target_patient": "MIMIC-666",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 10,
+    "session_duration": 36,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0093",
+    "target_patient": "MIMIC-650",
+    "hour_of_day": 11,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 9,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0151",
+    "target_patient": "MIMIC-267",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 35,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0335",
+    "target_patient": "MIMIC-718",
+    "hour_of_day": 17,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 17,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0220",
+    "target_patient": "MIMIC-191",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 6,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0041",
+    "target_patient": "MIMIC-235",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 158,
+    "session_duration": 330,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0311",
+    "target_patient": "MIMIC-855",
+    "hour_of_day": 16,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 37,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0161",
+    "target_patient": "MIMIC-317",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 10,
+    "session_duration": 32,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0092",
+    "target_patient": "MIMIC-666",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 14,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0122",
+    "target_patient": "MIMIC-127",
+    "hour_of_day": 17,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0271",
+    "target_patient": "MIMIC-833",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 42,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0474",
+    "target_patient": "MIMIC-295",
+    "hour_of_day": 12,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0315",
+    "target_patient": "MIMIC-145",
+    "hour_of_day": 13,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 16,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0462",
+    "target_patient": "MIMIC-126",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 6,
+    "session_duration": 8,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0212",
+    "target_patient": "MIMIC-304",
+    "hour_of_day": 12,
+    "day_of_week": 3,
+    "access_count": 2,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0366",
+    "target_patient": "MIMIC-245",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 2,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0548",
+    "target_patient": "MIMIC-144",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 37,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0123",
+    "target_patient": "MIMIC-227",
+    "hour_of_day": 13,
+    "day_of_week": 0,
+    "access_count": 9,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0416",
+    "target_patient": "MIMIC-137",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0321",
+    "target_patient": "MIMIC-37",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 7,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0477",
+    "target_patient": "MIMIC-193",
+    "hour_of_day": 14,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 29,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0460",
+    "target_patient": "MIMIC-719",
+    "hour_of_day": 8,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 5,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0168",
+    "target_patient": "MIMIC-294",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 4,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0108",
+    "target_patient": "MIMIC-131",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 29,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0159",
+    "target_patient": "MIMIC-82",
+    "hour_of_day": 11,
+    "day_of_week": 4,
+    "access_count": 10,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0111",
+    "target_patient": "MIMIC-668",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 34,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0139",
+    "target_patient": "MIMIC-806",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0207",
+    "target_patient": "MIMIC-193",
+    "hour_of_day": 18,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 28,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0579",
+    "target_patient": "MIMIC-810",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 6,
+    "session_duration": 30,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0239",
+    "target_patient": "MIMIC-87",
+    "hour_of_day": 14,
+    "day_of_week": 0,
+    "access_count": 6,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0278",
+    "target_patient": "MIMIC-840",
+    "hour_of_day": 15,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 38,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0463",
+    "target_patient": "MIMIC-256",
+    "hour_of_day": 15,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 39,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0325",
+    "target_patient": "MIMIC-734",
+    "hour_of_day": 12,
+    "day_of_week": 2,
+    "access_count": 8,
+    "session_duration": 43,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0334",
+    "target_patient": "MIMIC-759",
+    "hour_of_day": 16,
+    "day_of_week": 0,
+    "access_count": 5,
+    "session_duration": 21,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0402",
+    "target_patient": "MIMIC-804",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 7,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0322",
+    "target_patient": "MIMIC-161",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 9,
+    "session_duration": 22,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0267",
+    "target_patient": "MIMIC-96",
+    "hour_of_day": 9,
+    "day_of_week": 1,
+    "access_count": 5,
+    "session_duration": 17,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0298",
+    "target_patient": "MIMIC-304",
+    "hour_of_day": 15,
+    "day_of_week": 4,
+    "access_count": 3,
+    "session_duration": 32,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0242",
+    "target_patient": "MIMIC-125",
+    "hour_of_day": 9,
+    "day_of_week": 4,
+    "access_count": 9,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0133",
+    "target_patient": "MIMIC-763",
+    "hour_of_day": 15,
+    "day_of_week": 3,
+    "access_count": 1,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0445",
+    "target_patient": "MIMIC-292",
+    "hour_of_day": 11,
+    "day_of_week": 2,
+    "access_count": 4,
+    "session_duration": 26,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0063",
+    "target_patient": "MIMIC-156",
+    "hour_of_day": 0,
+    "day_of_week": 5,
+    "access_count": 119,
+    "session_duration": 264,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0076",
+    "target_patient": "MIMIC-832",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 101,
+    "session_duration": 538,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0403",
+    "target_patient": "MIMIC-12",
+    "hour_of_day": 17,
+    "day_of_week": 4,
+    "access_count": 2,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0136",
+    "target_patient": "MIMIC-709",
+    "hour_of_day": 15,
+    "day_of_week": 2,
+    "access_count": 5,
+    "session_duration": 21,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0517",
+    "target_patient": "MIMIC-821",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 16,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0097",
+    "target_patient": "MIMIC-306",
+    "hour_of_day": 9,
+    "day_of_week": 3,
+    "access_count": 3,
+    "session_duration": 34,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0086",
+    "target_patient": "MIMIC-653",
+    "hour_of_day": 3,
+    "day_of_week": 6,
+    "access_count": 191,
+    "session_duration": 185,
+    "actor_type": 2,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0469",
+    "target_patient": "MIMIC-849",
+    "hour_of_day": 18,
+    "day_of_week": 0,
+    "access_count": 1,
+    "session_duration": 10,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0381",
+    "target_patient": "MIMIC-724",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 9,
+    "session_duration": 45,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0422",
+    "target_patient": "MIMIC-133",
+    "hour_of_day": 14,
+    "day_of_week": 3,
+    "access_count": 10,
+    "session_duration": 8,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0532",
+    "target_patient": "MIMIC-647",
+    "hour_of_day": 10,
+    "day_of_week": 1,
+    "access_count": 7,
+    "session_duration": 40,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0237",
+    "target_patient": "MIMIC-845",
+    "hour_of_day": 9,
+    "day_of_week": 2,
+    "access_count": 7,
+    "session_duration": 25,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0044",
+    "target_patient": "MIMIC-18",
+    "hour_of_day": 3,
+    "day_of_week": 5,
+    "access_count": 158,
+    "session_duration": 213,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0095",
+    "target_patient": "MIMIC-762",
+    "hour_of_day": 11,
+    "day_of_week": 1,
+    "access_count": 1,
+    "session_duration": 11,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0286",
+    "target_patient": "MIMIC-747",
+    "hour_of_day": 12,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 26,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0145",
+    "target_patient": "MIMIC-708",
+    "hour_of_day": 10,
+    "day_of_week": 4,
+    "access_count": 5,
+    "session_duration": 10,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0061",
+    "target_patient": "MIMIC-297",
+    "hour_of_day": 22,
+    "day_of_week": 6,
+    "access_count": 185,
+    "session_duration": 124,
+    "actor_type": 3,
+    "is_anomaly": 1
+  },
+  {
+    "log_id": "L0503",
+    "target_patient": "MIMIC-112",
+    "hour_of_day": 12,
+    "day_of_week": 0,
+    "access_count": 7,
+    "session_duration": 36,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0429",
+    "target_patient": "MIMIC-220",
+    "hour_of_day": 16,
+    "day_of_week": 3,
+    "access_count": 9,
+    "session_duration": 13,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0243",
+    "target_patient": "MIMIC-705",
+    "hour_of_day": 15,
+    "day_of_week": 1,
+    "access_count": 2,
+    "session_duration": 27,
+    "actor_type": 1,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0542",
+    "target_patient": "MIMIC-78",
+    "hour_of_day": 17,
+    "day_of_week": 1,
+    "access_count": 4,
+    "session_duration": 18,
+    "actor_type": 0,
+    "is_anomaly": 0
+  },
+  {
+    "log_id": "L0210",
+    "target_patient": "MIMIC-287",
+    "hour_of_day": 18,
+    "day_of_week": 1,
+    "access_count": 8,
+    "session_duration": 6,
+    "actor_type": 1,
+    "is_anomaly": 0
+  }
+]

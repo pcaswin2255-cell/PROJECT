@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSE-EHR V2 | Secure Health Record Ledger</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=3.5">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fa-solid fa-server"></i> DSE-EHR <span>PRO</span></h2>
+                <p>Advanced Cryptographic EHR</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="overview">
+                    <i class="fa-solid fa-graduation-cap"></i> Project Overview
+                </a>
+                <a href="#" class="nav-item" data-target="dashboard">
+                    <i class="fa-solid fa-square-poll-vertical"></i> Security Dashboard
+                </a>
+                <a href="#" class="nav-item" data-target="patients">
+                    <i class="fa-solid fa-id-card-clip"></i> Patient Records
+                </a>
+                <a href="#" class="nav-item" data-target="search">
+                    <i class="fa-solid fa-magnifying-glass-shield"></i> Verifiable Search
+                </a>
+                <a href="#" class="nav-item" data-target="policies-view">
+                    <i class="fa-solid fa-file-contract"></i> Smart Policies
+                </a>
+                <a href="#" class="nav-item" data-target="blockchain">
+                    <i class="fa-solid fa-link-slash"></i> Redactable Chain
+                </a>
+                <a href="#" class="nav-item" data-target="performance-view">
+                    <i class="fa-solid fa-chart-line"></i> Performance Metrics
+                </a>
+                <a href="#" class="nav-item" data-target="ml-analytics">
+                    <i class="fa-solid fa-robot"></i> ML Security Audit
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="status-indicator">
+                    <span class="dot online"></span> System Secured
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-actions">
+                    <!-- Secure Clinician Identity Auth Panel -->
+                    <div class="role-selector-container" style="display:flex; align-items:center; gap:12px;">
+                        <label><i class="fa-solid fa-user-shield"></i> Active Identity: <strong id="active-role-display" style="color:var(--accent);">Doctor (Admin)</strong></label>
+                        <button class="btn btn-secondary btn-sm" onclick="openLoginModal()" style="padding:6px 12px; font-size:0.8rem; border-radius:8px;">
+                            <i class="fa-solid fa-user-lock"></i> Switch Role
+                        </button>
+                    </div>
+                    
+                    <div class="user-profile">
+                        <div class="avatar" id="active-user-avatar">DA</div>
+                        <span id="active-user-display">doctor_admin</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Project Overview View -->
+            <section id="overview" class="view-section active" style="padding: 3rem 4rem;">
+                <!-- Hero Section -->
+                <div class="hero-panel" style="background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(6, 182, 212, 0.05)); border: 1px solid var(--border); border-radius: 24px; padding: 3.5rem; margin-bottom: 2.5rem; backdrop-filter: var(--glass-blur); position: relative; overflow: hidden;">
+                    <div style="max-width: 950px; position: relative; z-index: 2;">
+                        <h2 style="font-family:'Outfit'; font-size: 2.8rem; font-weight: 800; line-height: 1.25; margin-bottom: 1.25rem; background: linear-gradient(135deg, #ffffff, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                            Dynamic Searchable Encryption (DSE) with Forward & Backward Privacy over Redactable Blockchain for EHR
+                        </h2>
+                        <p style="font-size: 1.15rem; line-height: 1.6; color: #cbd5e1; margin-bottom: 2rem;">
+                            An advanced cryptographic EHR system that resolves the conflict between clinical privacy and legal compliance. Securely search encrypted patient records without revealing keyword tokens, backed by an immutable Proof-of-Work audit trail supporting GDPR-compliant data erasure through chameleon hash redactions.
+                        </p>
+                        <div style="display: flex; gap: 1rem;">
+                            <button class="btn btn-primary" style="padding: 0.9rem 2rem; font-size: 1rem; border-radius: 12px;" onclick="document.querySelector('[data-target=dashboard]').click()">
+                                <i class="fa-solid fa-gauge-high"></i> Launch EHR Dashboard
+                            </button>
+                            <button class="btn btn-secondary" style="padding: 0.9rem 2rem; font-size: 1rem; border-radius: 12px;" onclick="document.querySelector('[data-target=search]').click()">
+                                <i class="fa-solid fa-magnifying-glass-shield"></i> Run Encrypted Search
+                            </button>
+                        </div>
+                    </div>
+                    <div style="position: absolute; right: -50px; bottom: -50px; font-size: 16rem; color: rgba(6, 182, 212, 0.03); z-index: 1; pointer-events: none;">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                </div>
+
+                <!-- Academic Specs & Cryptographic Overview -->
+                <div style="display: flex; gap: 2rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
+                    <div class="panel" style="flex: 1; min-width: 400px; margin-bottom: 0;">
+                        <div class="panel-header" style="background: rgba(37, 99, 235, 0.05);">
+                            <h3><i class="fa-solid fa-key" style="color:var(--accent); margin-right:8px;"></i> Cryptographic Privacy Protocol</h3>
+                        </div>
+                        <div class="panel-body" style="font-size: 1rem; line-height: 1.6;">
+                            <p style="margin-bottom: 1.5rem; color:#94a3b8;">Provides absolute privacy guarantees on clinician searches over the encrypted index:</p>
+                            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                                <li style="background: rgba(255,255,255,0.02); border: 1px solid var(--border); padding: 1.2rem; border-radius: 14px;">
+                                    <strong style="color:var(--accent); font-size: 1.1rem; display:block; margin-bottom: 4px;">Forward Privacy (Type I)</strong>
+                                    Ensures that inserting a new patient record leaks absolutely no relationship or association to previously searched keywords, protecting clinician query habits.
+                                </li>
+                                <li style="background: rgba(255,255,255,0.02); border: 1px solid var(--border); padding: 1.2rem; border-radius: 14px;">
+                                    <strong style="color:var(--accent); font-size: 1.1rem; display:block; margin-bottom: 4px;">Backward Privacy (Type I)</strong>
+                                    Ensures that deleting a record immediately and dynamically strips the document ID from future search outputs, preventing leakage of historical file details.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="panel" style="flex: 1; min-width: 400px; margin-bottom: 0;">
+                        <div class="panel-header" style="background: rgba(6, 182, 212, 0.05);">
+                            <h3><i class="fa-solid fa-cubes" style="color:var(--accent); margin-right:8px;"></i> Redactable Blockchain Ledger</h3>
+                        </div>
+                        <div class="panel-body" style="font-size: 1rem; line-height: 1.6;">
+                            <p style="margin-bottom: 1.5rem; color:#94a3b8;">Balances ledger immutability with the GDPR "Right to be Forgotten" (Article 17):</p>
+                            <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                                <li style="background: rgba(255,255,255,0.02); border: 1px solid var(--border); padding: 1.2rem; border-radius: 14px;">
+                                    <strong style="color:var(--accent); font-size: 1.1rem; display:block; margin-bottom: 4px;">Chameleon Hashing</strong>
+                                    Uses a public-key collision hashing method in block headers. Redacting content updates a block randomness factor (r) to yield the exact same hash, preserving block validity.
+                                </li>
+                                <li style="background: rgba(255,255,255,0.02); border: 1px solid var(--border); padding: 1.2rem; border-radius: 14px;">
+                                    <strong style="color:var(--accent); font-size: 1.1rem; display:block; margin-bottom: 4px;">Trapdoor Authorization</strong>
+                                    Only the patient consent authority holding the cryptographic trapdoor key can calculate hash collisions, keeping unauthorized users from tampering.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secure System Architecture Flow -->
+                <div class="panel" style="margin-bottom: 0;">
+                    <div class="panel-header" style="background: rgba(255, 255, 255, 0.02);">
+                        <h3><i class="fa-solid fa-diagram-project" style="color:var(--accent); margin-right:8px;"></i> Secure System Architecture Flow</h3>
+                    </div>
+                    <div class="panel-body" style="text-align:center; padding:3rem 2rem;">
+                        <div class="architecture-flow" style="display:flex; justify-content:space-around; align-items:center; flex-wrap:wrap; gap:2rem;">
+                            <div style="width:200px; padding:1.5rem; border:1px solid var(--border); background:rgba(0,0,0,0.3); border-radius:16px;">
+                                <i class="fa-solid fa-notes-medical" style="font-size:2.5rem; color:var(--accent); margin-bottom:12px; filter: drop-shadow(0 0 8px var(--accent-glow));"></i>
+                                <h4 style="font-weight:700; font-size:1rem; margin-bottom:6px;">MIMIC-III EHR</h4>
+                                <p style="font-size:0.75rem; color:var(--text-muted);">Demographics, diagnoses, and real lab measurements</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-right" style="font-size:1.8rem; color:var(--border);"></i>
+                            <div style="width:200px; padding:1.5rem; border:1px solid var(--accent); background:rgba(6, 182, 212, 0.03); border-radius:16px; box-shadow: 0 0 15px rgba(6, 182, 212, 0.15);">
+                                <i class="fa-solid fa-key" style="font-size:2.5rem; color:var(--accent); margin-bottom:12px; filter: drop-shadow(0 0 8px var(--accent-glow));"></i>
+                                <h4 style="font-weight:700; font-size:1rem; margin-bottom:6px;">DSE Encryption</h4>
+                                <p style="font-size:0.75rem; color:var(--text-muted);">Secure index token generation and AES-256 ciphers</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-right" style="font-size:1.8rem; color:var(--border);"></i>
+                            <div style="width:200px; padding:1.5rem; border:1px solid var(--border); background:rgba(0,0,0,0.3); border-radius:16px;">
+                                <i class="fa-solid fa-link-slash" style="font-size:2.5rem; color:var(--accent); margin-bottom:12px; filter: drop-shadow(0 0 8px var(--accent-glow));"></i>
+                                <h4 style="font-weight:700; font-size:1rem; margin-bottom:6px;">PoW Commit</h4>
+                                <p style="font-size:0.75rem; color:var(--text-muted);">Transactions sealed into blocks linked via Chameleon Hashes</p>
+                            </div>
+                            <i class="fa-solid fa-arrow-right" style="font-size:1.8rem; color:var(--border);"></i>
+                            <div style="width:200px; padding:1.5rem; border:1px solid var(--border); background:rgba(0,0,0,0.3); border-radius:16px;">
+                                <i class="fa-solid fa-robot" style="font-size:2.5rem; color:var(--accent); margin-bottom:12px; filter: drop-shadow(0 0 8px var(--accent-glow));"></i>
+                                <h4 style="font-weight:700; font-size:1rem; margin-bottom:6px;">Security Audit</h4>
+                                <p style="font-size:0.75rem; color:var(--text-muted);">Isolation Forest audits clinician logs for access anomalies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard View -->
+            <section id="dashboard" class="view-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon purple-gradient"><i class="fa-solid fa-hospital-user"></i></div>
+                        <div class="stat-info">
+                            <h3>Total Patient Index</h3>
+                            <p id="stat-patients">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue-gradient"><i class="fa-solid fa-key"></i></div>
+                        <div class="stat-info">
+                            <h3>EDB Search Tokens</h3>
+                            <p id="stat-dse-entries">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon emerald-gradient"><i class="fa-solid fa-cubes"></i></div>
+                        <div class="stat-info">
+                            <h3>Blockchain Height</h3>
+                            <p id="stat-blocks">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon gold-gradient"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="stat-info">
+                            <h3>Consensus Integrity</h3>
+                            <p id="stat-integrity" class="text-success">Validated</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-panels">
+                    <div class="panel" style="flex: 1; min-width: 320px;">
+                        <div class="panel-header">
+                            <h3>MIMIC-III Risk Spread</h3>
+                        </div>
+                        <div class="panel-body" style="position: relative; height: 280px;">
+                            <canvas id="riskChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="panel" style="flex: 2; min-width: 320px;">
+                        <div class="panel-header">
+                            <h3>Simulated Anomalous Activity Trends</h3>
+                        </div>
+                        <div class="panel-body" style="position: relative; height: 280px;">
+                            <canvas id="anomalyChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Security Audit Event Logs -->
+                <div class="panel" style="margin-top:2rem;">
+                    <div class="panel-header" style="background:rgba(6, 182, 212, 0.02); display:flex; justify-content:space-between; align-items:center;">
+                        <h3><i class="fa-solid fa-receipt" style="color:var(--accent); margin-right:8px;"></i> Recent Security Audit Event Logs</h3>
+                        <span style="font-size:0.75rem; background:rgba(6, 182, 212, 0.1); color:var(--accent); border:1px solid rgba(6, 182, 212, 0.2); padding:2px 8px; border-radius:4px;">Node-01 Active</span>
+                    </div>
+                    <div class="panel-body" style="padding:1.5rem 2rem;">
+                        <div id="system-event-logs" style="font-family:monospace; font-size:0.9rem; line-height:1.6; max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:8px;">
+                            <div style="border-bottom:1px solid rgba(255,255,255,0.02); padding-bottom:6px;"><span style="color:#64748b;">[09:28:12]</span> <span class="text-success">[CONSENSUS]</span> Block #101 verified successfully. Nonce: 88472. Hash Collision checks: PASSED.</div>
+                            <div style="border-bottom:1px solid rgba(255,255,255,0.02); padding-bottom:6px;"><span style="color:#64748b;">[09:27:01]</span> <span class="text-info">[DSE-ENGINE]</span> Secure index initialized. Loaded 965 keyword-document mapping tokens.</div>
+                            <div style="border-bottom:1px solid rgba(255,255,255,0.02); padding-bottom:6px;"><span style="color:#64748b;">[09:25:34]</span> <span class="text-warning">[SMART-CONTRACT]</span> ABAC access policy deployed on-chain for roles: Doctor, Nurse, Researcher.</div>
+                            <div style="border-bottom:1px solid rgba(255,255,255,0.02); padding-bottom:6px;"><span style="color:#64748b;">[09:24:19]</span> <span style="color:var(--accent);">[ML-AUDIT]</span> Isolation Forest model loaded. Audited 600 historic clinician access profiles.</div>
+                            <div style="border-bottom:1px solid rgba(255,255,255,0.02); padding-bottom:6px;"><span style="color:#64748b;">[09:22:15]</span> <span class="text-success">[BLOCKCHAIN]</span> Genesis block committed. Cryptographic Chameleon hash trapdoor: SECURED.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Patients View -->
+            <section id="patients" class="view-section">
+                <div class="action-bar">
+                    <button class="btn btn-primary" onclick="showAddPatientModal()">
+                        <i class="fa-solid fa-plus"></i> Index New Patient
+                    </button>
+                </div>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Patient ID</th>
+                                <th>Full Name</th>
+                                <th>Age</th>
+                                <th>ICD-9 Diagnoses (MIMIC)</th>
+                                <th>Random Forest Risk</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="patients-table-body">
+                            <tr><td colspan="6" class="text-center">Loading index records...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Encrypted Search View -->
+            <section id="search" class="view-section">
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" id="keyword-search" placeholder="Search diagnosis or medication (e.g. Diabetes, Pneumonia, Aspirin)">
+                        <button class="btn btn-primary" onclick="performSearch()">
+                            <i class="fa-solid fa-magnifying-glass"></i> Secure Query
+                        </button>
+                    </div>
+                    <div class="search-meta">
+                        <p class="search-help"><i class="fa-solid fa-lock"></i> Query tokens are derived locally using HKDF-HMAC subkeys. Server remains zero-knowledge.</p>
+                        <div id="search-role-badge" class="role-badge">Active Query Role: <span id="current-search-role">Doctor</span></div>
+                    </div>
+                </div>
+                
+                <!-- Verifiable Search Result Badge -->
+                <div class="search-results-container" id="search-results-container" style="display:none;">
+                    <div class="results-header-panel">
+                        <h3>Query Output</h3>
+                        <div id="verification-panel" class="verification-badge">
+                            <i class="fa-solid fa-certificate"></i> Verified Search: <span id="verification-hash">None</span>
+                        </div>
+                    </div>
+                    
+                    <div class="perf-alert-panel">
+                        <i class="fa-solid fa-gauge-high"></i> Cryptographic Search Latency: <strong id="search-latency-val">0.00</strong> ms
+                    </div>
+                    
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Patient ID</th>
+                                    <th>Patient Name</th>
+                                    <th>Plaintext Decryption Payload</th>
+                                </tr>
+                            </thead>
+                            <tbody id="search-results-body">
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Cryptographic Privacy Proof (Forward & Backward Privacy) -->
+                    <div class="panel" style="margin-top:2rem;">
+                        <div class="panel-header" style="background:rgba(37,99,235,0.05);">
+                            <h3><i class="fa-solid fa-key" style="color:var(--accent); margin-right:8px;"></i> Cryptographic Privacy Proof (Forward & Backward Privacy Verification)</h3>
+                        </div>
+                        <div class="panel-body">
+                            <div style="display:flex; gap:1.5rem; flex-wrap:wrap;">
+                                <div style="flex:1; min-width:300px; background:rgba(255,255,255,0.02); border:1px solid var(--border); border-radius:12px; padding:1.2rem;">
+                                    <h4 style="color:var(--accent); font-weight:700; margin-bottom:8px;"><i class="fa-solid fa-arrow-right-long"></i> Forward Privacy Verification</h4>
+                                    <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:10px;">Keyword Counter state: <strong id="proof-counter" style="color:white;">0</strong>. Derives unlinkable EDB addresses:</p>
+                                    <div id="proof-addresses" style="font-family:monospace; font-size:0.75rem; background:rgba(0,0,0,0.3); padding:8px; border-radius:6px; max-height:120px; overflow-y:auto; word-break:break-all; line-height: 1.4; color: #cbd5e1;">
+                                        None
+                                    </div>
+                                    <p style="font-size:0.75rem; color:var(--text-muted); margin-top:8px;">Since every search generates a new address using PRF with incrementing counters, the server cannot link this search to any future inserts.</p>
+                                </div>
+                                <div style="flex:1; min-width:300px; background:rgba(255,255,255,0.02); border:1px solid var(--border); border-radius:12px; padding:1.2rem;">
+                                    <h4 style="color:var(--accent); font-weight:700; margin-bottom:8px;"><i class="fa-solid fa-arrow-left-long"></i> Backward Privacy Verification (Type I)</h4>
+                                    <div style="font-size:0.85rem; margin-bottom:10px;">
+                                        <div>All decrypted operations scanned:</div>
+                                        <div style="margin-top:6px; display:flex; gap:10px;">
+                                            <div>Added doc IDs: <span id="proof-added" style="font-family:monospace; color:var(--success);">None</span></div>
+                                            <div>Deleted doc IDs: <span id="proof-deleted" style="font-family:monospace; color:var(--danger);">None</span></div>
+                                        </div>
+                                    </div>
+                                    <div style="background:rgba(0,0,0,0.3); border:1px solid var(--border); padding:10px; border-radius:8px; font-size:0.85rem;">
+                                        <div style="font-weight:700; color:var(--accent); margin-bottom:4px;">Set Subtraction Resolution:</div>
+                                        <div style="font-family:monospace;">Live = {Added} \\ {Deleted} = <span id="proof-live" style="color:var(--success);">{}</span></div>
+                                    </div>
+                                    <p style="font-size:0.75rem; color:var(--text-muted); margin-top:8px;">Because deletes are stored as encrypted DEL operations alongside ADD operations and resolved locally, the server is blind to whether active keys exist.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Smart Contract Policies View -->
+            <section id="policies-view" class="view-section">
+                <div class="policies-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Active ABAC Smart Contract Policies</h3>
+                        </div>
+                        <div class="panel-body">
+                            <p class="section-desc">These access policies are simulated smart contracts deployed on the blockchain, controlling which clinician roles can search specific medical conditions.</p>
+                            <div class="policy-list" id="policies-container">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Modify Smart Contract Rule</h3>
+                        </div>
+                        <div class="panel-body">
+                            <form id="policy-form" class="form-layout">
+                                <div class="form-group">
+                                    <label>Role</label>
+                                    <select id="policy-role-select">
+                                        <option value="Doctor">Doctor</option>
+                                        <option value="Nurse">Nurse</option>
+                                        <option value="Researcher">Researcher</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Allowed Query Keywords (Comma Separated)</label>
+                                    <input type="text" id="policy-keywords-input" placeholder="e.g. diabetes, hypertension, pneumonia">
+                                </div>
+                                <button type="button" class="btn btn-primary" onclick="updateSmartPolicy()">Deploy Smart Contract Update</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Blockchain View -->
+            <section id="blockchain" class="view-section">
+                <div class="action-bar">
+                    <button class="btn btn-secondary" onclick="loadBlockchain()">
+                        <i class="fa-solid fa-rotate-right"></i> Refresh Chain
+                    </button>
+                    <button class="btn btn-warning" onclick="verifyChain()">
+                        <i class="fa-solid fa-circle-check"></i> Audit Chain Integrity
+                    </button>
+                    <button class="btn btn-danger" onclick="showRedactModal()">
+                        <i class="fa-solid fa-eraser"></i> GDPR Article 17 Redact
+                    </button>
+                </div>
+                <div class="blockchain-container" id="blockchain-blocks">
+                    <div class="text-center">Loading ledger blocks...</div>
+                </div>
+            </section>
+
+            <!-- Performance Metrics View -->
+            <section id="performance-view" class="view-section">
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 2rem;">
+                    <!-- Mode Latency Chart -->
+                    <div class="panel" style="flex: 1; min-width: 400px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-chart-line" style="color:var(--accent); margin-right:8px;"></i> Comparative Mode Search Latency</h3>
+                        </div>
+                        <div class="panel-body text-center" style="padding: 1rem;">
+                            <img src="/static/images/performance_comparison.png?v=1" alt="Performance Mode Latency Chart" style="max-width: 100%; border-radius: 8px; border: 1px solid var(--border);">
+                            <p style="font-size:0.8rem; color:var(--text-muted); margin-top:10px; line-height:1.4; text-align:left;">
+                                <strong>Mode 1 (Baseline SSE):</strong> Pure AES encryption and basic keyword mapping indices.<br/>
+                                <strong>Mode 2 (AES + DSE):</strong> Full dynamic searchable encryption with forward/backward privacy counters.<br/>
+                                <strong>Mode 3 (AES + DSE + Blockchain):</strong> Adds redactable chameleon ledger block logging validation.<br/>
+                                <strong>Mode 4 (Proposed System):</strong> The complete pipeline containing ABAC policy checking and dual-model machine learning auditing.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Blockchain Hashing & Mining Chart -->
+                    <div class="panel" style="flex: 1; min-width: 400px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-cubes" style="color:var(--accent); margin-right:8px;"></i> Blockchain Core Mining & Hashing Latencies</h3>
+                        </div>
+                        <div class="panel-body text-center" style="padding: 1rem;">
+                            <img src="/static/images/blockchain_benchmarks.png?v=1" alt="Blockchain Core Benchmarks Chart" style="max-width: 100%; border-radius: 8px; border: 1px solid var(--border);">
+                            <p style="font-size:0.8rem; color:var(--text-muted); margin-top:10px; line-height:1.4; text-align:left;">
+                                <strong>Mining Time:</strong> Duration to solve the target PoW consensus check.<br/>
+                                <strong>Chameleon Hash Time (x50):</strong> Delay incurred by calculating Chameleon key hashes. Scaled 50x for display.<br/>
+                                <strong>Verification Time (x100):</strong> Validation check delay of block structure. Scaled 100x for display.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metrics Tables Grid -->
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 2rem;">
+                    <!-- Table 1: Execution Overhead -->
+                    <div class="panel" style="flex: 1.2; min-width: 320px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-table" style="color:var(--accent); margin-right:8px;"></i> Execution Overhead & System Resources</h3>
+                        </div>
+                        <div class="panel-body" style="padding: 1rem;">
+                            <div class="table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Dataset Size</th>
+                                            <th>Encrypt (ms)</th>
+                                            <th>Search (ms)</th>
+                                            <th>Insert (ms)</th>
+                                            <th>Delete (ms)</th>
+                                            <th>BC Write (ms)</th>
+                                            <th>Memory (MB)</th>
+                                            <th>CPU (%)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="metrics-overhead-body">
+                                        <!-- Loaded dynamically -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Table 2: Mode Latencies -->
+                    <div class="panel" style="flex: 1; min-width: 320px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-code-compare" style="color:var(--accent); margin-right:8px;"></i> Mode Search Latency Table (ms)</h3>
+                        </div>
+                        <div class="panel-body" style="padding: 1rem;">
+                            <div class="table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Records</th>
+                                            <th>Mode 1</th>
+                                            <th>Mode 2</th>
+                                            <th>Mode 3</th>
+                                            <th>Mode 4</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="metrics-modes-body">
+                                        <!-- Loaded dynamically -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attack Leakage Demo -->
+                <div class="panel">
+                    <div class="panel-header" style="background: rgba(225, 29, 72, 0.03);">
+                        <h3><i class="fa-solid fa-shield-virus" style="color:var(--danger); margin-right:8px;"></i> Forward Privacy Security Attack Simulation</h3>
+                    </div>
+                    <div class="panel-body" style="padding: 1.5rem 2rem;">
+                        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                            <div style="flex: 1; min-width: 300px; padding: 1rem; background: rgba(225,29,72,0.02); border: 1px solid rgba(225,29,72,0.1); border-radius: 8px;">
+                                <h4 style="color:var(--danger); margin-bottom:10px;"><i class="fa-solid fa-unlock-keyhole"></i> WITHOUT Forward Privacy (Baseline Attack)</h4>
+                                <p style="font-size:0.85rem; line-height:1.5; margin-bottom:10px;">An attacker logs database update requests. When a new clinical record is inserted, the indexing address is computed directly from the keyword: <code style="color:var(--danger);">addr = Hash("diabetes")</code>.</p>
+                                <div style="font-family:monospace; font-size:0.8rem; background:var(--bg-dark); padding:10px; border-radius:6px; border:1px solid var(--border); line-height:1.4;">
+                                    [ATTACKER LOG] Update detected: EDB index address = 'ef53a01'<br/>
+                                    [ATTACKER LOG] Query for 'diabetes' detected: token = 'ef53a01'<br/>
+                                    <span style="color:var(--danger); font-weight:bold;">[RESULT] LEAKED! Attacker knows the new patient has 'diabetes'.</span>
+                                </div>
+                            </div>
+                            
+                            <div style="flex: 1; min-width: 300px; padding: 1rem; background: rgba(16,185,129,0.02); border: 1px solid rgba(16,185,129,0.1); border-radius: 8px;">
+                                <h4 style="color:var(--success); margin-bottom:10px;"><i class="fa-solid fa-lock"></i> WITH Forward Privacy (Proposed Defense)</h4>
+                                <p style="font-size:0.85rem; line-height:1.5; margin-bottom:10px;">The client keeps a monotonically increasing counter $c_w$ for keyword $w$. The insertion address changes dynamically: <code style="color:var(--success);">addr = PRF(K, w || c)</code>.</p>
+                                <div style="font-family:monospace; font-size:0.8rem; background:var(--bg-dark); padding:10px; border-radius:6px; border:1px solid var(--border); line-height:1.4;">
+                                    [ATTACKER LOG] Update detected: EDB index address = '7d29bc3'<br/>
+                                    [ATTACKER LOG] Query for 'diabetes' detected: tokens = ['ef53a01', 'a012de9']<br/>
+                                    <span style="color:var(--success); font-weight:bold;">[RESULT] SECURED! Counter-based address cannot be linked to queries.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ML Analytics View -->
+            <section id="ml-analytics" class="view-section">
+                <div class="ml-grid">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h3>Access Log Security Audit (Isolation Forest)</h3>
+                        </div>
+                        <div class="panel-body">
+                            <form id="anomaly-form" class="form-layout">
+                                <div class="form-group">
+                                    <label>Hour of Day (0-23)</label>
+                                    <input type="number" id="anom_hour" min="0" max="23" value="14">
+                                </div>
+                                <div class="form-group">
+                                    <label>Day of Week (0-6, 0=Monday)</label>
+                                    <input type="number" id="anom_day" min="0" max="6" value="2">
+                                </div>
+                                <div class="form-group">
+                                    <label>Records Accessed Count</label>
+                                    <input type="number" id="anom_count" value="5">
+                                </div>
+                                <div class="form-group">
+                                    <label>Session Duration (minutes)</label>
+                                    <input type="number" id="anom_dur" value="15">
+                                </div>
+                                <div class="form-group">
+                                    <label>Actor Category (0=Doctor, 1=Nurse, 2=Researcher, 3=External)</label>
+                                    <input type="number" id="anom_actor" min="0" max="3" value="0">
+                                </div>
+                                <button type="button" class="btn btn-primary" onclick="checkAnomaly()">Audit Access Profile</button>
+                            </form>
+                            <div id="anomaly-result" class="mt-4" style="display:none;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="panel" style="display: flex; flex-direction: column; gap: 15px;">
+                        <div class="panel-header">
+                            <h3><i class="fa-solid fa-brain" style="color:var(--accent); margin-right:8px;"></i> Model Performance Evaluations</h3>
+                        </div>
+                        <div class="panel-body" style="padding:1rem;">
+                            <!-- Performance Metrics Table -->
+                            <div class="table-container" style="margin-bottom:1.5rem;">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Model</th>
+                                            <th>Accuracy</th>
+                                            <th>Precision</th>
+                                            <th>Recall</th>
+                                            <th>F1-Score</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="ml-metrics-table-body">
+                                        <!-- Loaded dynamically -->
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                                <div style="flex:1; min-width: 220px; text-align: center;">
+                                    <h4 style="font-size:0.85rem; margin-bottom:8px;">Receiver Operating Characteristic (ROC)</h4>
+                                    <img src="/static/images/roc_curve.png?v=1" alt="ROC Curve" style="width:100%; border-radius:6px; border:1px solid var(--border);">
+                                </div>
+                                <div style="flex:1; min-width: 220px; text-align: center;">
+                                    <h4 style="font-size:0.85rem; margin-bottom:8px;">Random Forest Confusion Matrix</h4>
+                                    <img src="/static/images/confusion_matrix.png?v=1" alt="Confusion Matrix" style="width:100%; border-radius:6px; border:1px solid var(--border);">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel" style="margin-top:2rem;">
+                    <div class="panel-header">
+                        <h3>Flagged Security Anomalies (Isolation Forest Audit Output)</h3>
+                    </div>
+                    <div class="panel-body">
+                        <p class="section-desc">The following access logs from the simulated clinical environment were flagged by the Isolation Forest model as anomalous security incidents.</p>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Log ID</th>
+                                        <th>Target Patient</th>
+                                        <th>Hour of Day</th>
+                                        <th>Access Count</th>
+                                        <th>Session Duration</th>
+                                        <th>Actor Type</th>
+                                        <th>Isolation Anomaly Score</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="flagged-anomalies-body">
+                                    <tr><td colspan="7" class="text-center">Loading anomaly logs...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <!-- Add Patient Modal -->
+    <div id="addPatientModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('addPatientModal')">&times;</span>
+            <h2>Index New Patient Record</h2>
+            <form id="add-patient-form">
+                <div class="form-group">
+                    <label>Patient ID</label>
+                    <input type="text" id="add_id" required placeholder="e.g. MIMIC-9999">
+                </div>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="add_name" required placeholder="e.g. Alice Smith">
+                </div>
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" id="add_age" required value="45">
+                </div>
+                <div class="form-group">
+                    <label>Diagnoses (comma separated)</label>
+                    <input type="text" id="add_diagnoses" placeholder="e.g. Diabetes, Hypertension">
+                </div>
+                <button type="button" class="btn btn-primary" onclick="submitAddPatient()">Encrypt & Block Commit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Redact Modal -->
+    <div id="redactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('redactModal')">&times;</span>
+            <h2>GDPR Article 17 Chameleon Redaction</h2>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom: 15px;">Modify a ledger transaction. The hash collision will ensure blockchain validation checks continue to pass.</p>
+            <form id="redact-form">
+                <div class="form-group">
+                    <label>Block Index</label>
+                    <input type="number" id="redact_block_idx" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label>Transaction Index</label>
+                    <input type="number" id="redact_tx_idx" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label>Trapdoor Key</label>
+                    <input type="password" id="redact_trapdoor" required value="secret_trapdoor_key_for_admin">
+                </div>
+                <button type="button" class="btn btn-danger" onclick="submitRedact()">Execute Redaction</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content" style="max-width: 420px;">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2 style="font-family:'Outfit'; margin-bottom: 5px;"><i class="fa-solid fa-user-lock" style="color:var(--accent);"></i> Switch Identity</h2>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom: 20px;">Authenticate with mock credentials to simulate ABAC token release.</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Username</label>
+                    <select id="login_username" style="background:var(--bg-dark); border:1px solid var(--border); color:var(--text-main); padding:10px; border-radius:8px; width:100%; outline:none; margin-top:5px;">
+                        <option value="doctor_admin">doctor_admin (Doctor)</option>
+                        <option value="nurse_staff">nurse_staff (Nurse)</option>
+                        <option value="researcher_acad">researcher_acad (Researcher)</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-top: 15px;">
+                    <label>Password</label>
+                    <input type="password" id="login_password" required placeholder="Enter role password" style="background:var(--bg-dark); border:1px solid var(--border); color:var(--text-main); padding:10px; border-radius:8px; width:100%; outline:none; margin-top:5px;">
+                </div>
+                <button type="button" class="btn btn-primary" onclick="submitLogin()" style="width:100%; margin-top:20px; padding:12px;">Authenticate & Switch</button>
+            </form>
+            <div style="margin-top:20px; font-size:0.75rem; border-top:1px solid var(--border); padding-top:12px; color:var(--text-muted);">
+                <strong>Credentials Quick Reference:</strong><br>
+                • doctor_admin / doc_secure_2026<br>
+                • nurse_staff / nurse_clinical_99<br>
+                • researcher_acad / research_papers_xyz
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js?v=3.5"></script>
+</body>
+</html>
